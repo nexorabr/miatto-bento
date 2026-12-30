@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Miatto Café | Cafeteria temática em Bento Gonçalves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--g:#23262b;--s:#f08e6a;--sd:#b4452a;--c:#fbf1e4;--k:#3a2418;--p:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}
+body{font:400 17px/1.55 Manrope,sans-serif;background:var(--c);color:var(--k);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"DM Serif Display",serif;font-weight:400;line-height:1.05}
+h2{font-size:clamp(34px,7vw,64px);margin-bottom:18px}
+.lbl{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sd);margin-bottom:14px}
+.dk .lbl{color:var(--s)}
+section{padding:80px var(--p)}
+.in{max-width:1180px;margin:auto}
+.dk{background:var(--g);color:var(--c)}
+.btn{display:inline-block;background:var(--s);color:var(--g);font-weight:800;padding:16px 26px;border-radius:6px;text-decoration:none;min-height:52px}
+.btn.o{background:none;border:2px solid var(--c);color:var(--c)}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}
+/* topo */
+.hero{padding:0;display:grid;grid-template-columns:minmax(0,1fr);background:var(--g);color:var(--c)}
+.hero .pic{aspect-ratio:4/5;max-height:70vh;width:100%}
+.hero .tx{padding:40px var(--p) 56px}
+.hero h1{font-size:clamp(46px,12vw,104px);margin:10px 0 18px}
+.hero h1 em{color:var(--s);font-style:normal}
+.hero p{font-size:19px;max-width:30em;margin-bottom:28px;color:#eadfd0}
+.bs{display:flex;gap:12px;flex-wrap:wrap}
+.nota{display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px;margin-bottom:6px}
+.nota b{font-family:"DM Serif Display";font-size:34px;color:var(--s);font-weight:400}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(100vh,900px)}
+.hero .pic{order:2;aspect-ratio:auto;max-height:none;height:100%}.hero .tx{display:flex;flex-direction:column;justify-content:center;padding:60px var(--p)}}
+/* faixa */
+.faixa{background:var(--s);color:var(--g);padding:22px var(--p);font-weight:800;display:flex;gap:10px 36px;flex-wrap:wrap;justify-content:center;text-align:center;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+/* vitrine */
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:36px}
+.card{background:#fff;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;border-bottom:6px solid var(--s)}
+.card .pic{aspect-ratio:4/4.4}
+.ct{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ct h3{font-size:32px}.ct p{flex:1}
+.lk{font-weight:800;color:var(--sd);text-decoration:none;border-bottom:2px solid var(--s);align-self:flex-start;padding:10px 0;min-height:44px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* frase */
+.frase{text-align:center;padding:110px var(--p)}
+.frase p{font-family:"DM Serif Display";font-size:clamp(32px,6.5vw,66px);line-height:1.12;max-width:16em;margin:auto}
+/* casa */
+.casa .in{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{aspect-ratio:4/3}
+.casa ul{list-style:none;padding:0;margin-top:22px;display:grid;gap:14px}
+.casa li{border-left:4px solid var(--s);padding-left:16px}
+@media(min-width:900px){.casa .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+.casa .duo{display:grid;gap:20px}
+/* ocasioes */
+.oc{display:grid;gap:0;margin-top:30px;border-top:1px solid rgba(251,241,228,.25)}
+.oc div{padding:26px 0;border-bottom:1px solid rgba(251,241,228,.25)}
+.oc h3{font-size:30px;color:var(--s);margin-bottom:6px}
+@media(min-width:800px){.oc{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;border:0}.oc div{border:0;border-top:1px solid rgba(251,241,228,.25)}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
+.g .pic{aspect-ratio:3/4}.g0 .pic,.g4 .pic{aspect-ratio:4/3}.g0,.g4{grid-column:1/-1}
+@media(min-width:800px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.g0,.g4{grid-column:span 2}.g .pic{aspect-ratio:4/3}}
+/* depoimentos */
+.dep{display:grid;gap:22px;margin-top:30px}
+.dep blockquote{background:var(--c);color:var(--k);padding:28px;border-radius:4px;font-size:17px}
+.dep cite{display:block;margin-top:16px;font-style:normal;font-weight:800;color:var(--sd);font-size:15px}
+@media(min-width:900px){.dep{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+[data-pedido]{background:#fff;padding:28px;border-radius:4px;border-bottom:6px solid var(--s);max-width:760px;margin-top:28px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+[data-pedido] legend{font-family:"DM Serif Display";font-size:28px;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){border:2px solid #e3d3bf;border-radius:4px;padding:12px 16px;display:flex;align-items:center;font-weight:700}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--g);color:var(--c);border-color:var(--g)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--s);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid #e3d3bf;border-radius:4px;padding:10px 14px;font:inherit;margin:8px 0 18px;display:block;color:var(--k)}
+[data-msg]{background:var(--c);padding:16px;border-radius:4px;margin-bottom:20px;font-size:16px}
+/* duvidas */
+details{border-bottom:1px solid #d9c6ae;padding:6px 0;max-width:820px}
+summary{font-weight:800;font-size:18px}details p{padding:4px 0 18px}
+/* horario */
+.hor{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px}
+.hor dt{font-weight:800}
+@media(min-width:800px){.hor{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--g);color:#d9cdbd;padding:40px var(--p) 110px;font-size:15px;text-align:center}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.3);transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:280px}}
+</style></head><body>
+<header class="hero">
+<div class="pic" data-abre="0"><img src="img/ninho.jpg" alt="Taça gelada de chocolate, sobremesa de chocolate" width="900" height="1000"></div>
+<div class="tx">
+<p class="lbl" data-abre="1">Cafeteria temática, Bento Gonçalves</p>
+<h1 data-abre="2">Miatto <em>Café</em></h1>
+<p data-abre="3">Café, doces, salgados e lanches num lugar aconchegante, para quem gosta de gatos e para quem não gosta também.</p>
+<div class="nota" data-abre="4"><b>4,8</b> no Google, em 148 avaliações</div>
+<div class="bs" data-abre="5" style="margin-top:20px"><a data-btn class="btn" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn o" href="#vitrine">Ver o que tem</a></div>
+</div></header>
+<div class="faixa"><span>Terça a sábado, 7h30 às 18h30</span><span>Domingo, 15h às 18h30</span><span>Centro, Bento Gonçalves</span></div>
+<section id="vitrine"><div class="in"><p class="lbl">A vitrine</p><h2>Escolha o seu e peça pelo WhatsApp</h2><p>Cada item abre a conversa com o pedido pronto. Os valores a gente passa na conversa.</p><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/ninho.jpg" alt="Taça gelada de chocolate" width="900" height="1000" loading="lazy"></div><div class="ct"><h3>Taça gelada de chocolate</h3><p>Sobremesa gelada de chocolate na taça, para fechar a visita com algo doce.</p><a data-btn class="lk" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Ninho%20de%20Gato.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir Taça gelada de chocolate</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/gatolatte.jpg" alt="Café com leite" width="900" height="1000" loading="lazy"></div><div class="ct"><h3>Café com leite</h3><p>Café com leite na xícara da casa, para a pausa que ninguém quer pular.</p><a data-btn class="lk" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Gato%20Latte.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir Café com leite</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/expresso.jpg" alt="Expresso" width="900" height="1000" loading="lazy"></div><div class="ct"><h3>Expresso</h3><p>Para quem quer só o café, curto e bem feito, e um doce do lado.</p><a data-btn class="lk" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Expresso.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir Expresso</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mocca.jpg" alt="Mocca" width="900" height="1000" loading="lazy"></div><div class="ct"><h3>Mocca</h3><p>Café com chocolate e leite, para quando a tarde pede algo mais encorpado.</p><a data-btn class="lk" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Mocca%20Gourmet.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir Mocca</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/torrada.jpg" alt="Torrada na chapa" width="900" height="1000" loading="lazy"></div><div class="ct"><h3>Torrada na chapa</h3><p>Para quando a fome é de lanche de verdade, e não de beliscar.</p><a data-btn class="lk" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torrada%20Colonial.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir Torrada na chapa</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/omelete.jpg" alt="Omelete" width="900" height="1000" loading="lazy"></div><div class="ct"><h3>Omelete</h3><p>Para começar o dia com calma.</p><a data-btn class="lk" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Omelete.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir Omelete</a></div></article></div></div></section>
+<section class="dk frase"><p data-palavras>Tudo muito saboroso, num lugar que dá vontade de ficar mais um pouco.</p></section>
+<section class="casa"><div class="in"><div class="duo"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="" loading="lazy"></div></div><div data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="" loading="lazy"></div></div></div>
+<div><p class="lbl">A casa</p><h2>Um café para sentar com calma</h2><p>Na Rua General Gomes Carneiro, 83, no Centro. Quem já foi conta que o ambiente é aconchegante e limpo e que a casa é temática de gatinhos.</p>
+<ul><li><b>Para ler um pouco.</b> Uma cliente comenta que há livros para leitura.</li><li><b>Para almoçar.</b> Uma cliente conta que a casa lançou massas para o almoço.</li><li><b>Para ir com o pet.</b> Uma cliente conta que há um espaço reservado aos peludos.</li></ul></div></div></section>
+<section class="dk"><div class="in"><p class="lbl">Para cada ocasião</p><h2>Quando passar por aqui</h2>
+<div class="oc"><div><h3>De manhã</h3><p>Abrimos às 7h30, de terça a sábado. Um café e uma torrada antes do trabalho.</p></div><div><h3>À tarde</h3><p>Uma sobremesa gelada ou um café com chocolate para dividir a conversa.</p></div><div><h3>No domingo</h3><p>Das 15h às 18h30, para o lanche de quem quer um fim de dia tranquilo.</p></div></div></div></section>
+<section><div class="in"><p class="lbl">Galeria</p><h2>Da fachada à xícara</h2><div class="gal"><div class="g g0" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="" loading="lazy"></div></div><div class="g g1" data-entra="foto"><div class="pic"><img src="img/mocca.jpg" alt="" loading="lazy"></div></div><div class="g g2" data-entra="foto"><div class="pic"><img src="img/omelete.jpg" alt="" loading="lazy"></div></div><div class="g g3" data-entra="foto"><div class="pic"><img src="img/torrada.jpg" alt="" loading="lazy"></div></div><div class="g g4" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="" loading="lazy"></div></div><div class="g g5" data-entra="foto"><div class="pic"><img src="img/expresso.jpg" alt="" loading="lazy"></div></div></div></div></section>
+<section class="dk"><div class="in"><p class="lbl">Quem deu 5 estrelas</p><h2>O que dizem por aí</h2><div class="dep">
+<blockquote>Foi muito bacana, a cafeteria é muito aconchegante e temática de gatinhos, ideal pra quem gosta e pra quem não gosta também. Tudo muito saboroso e o atendimento muito prestativo<cite>Ester O., no Google</cite></blockquote>
+<blockquote>Ambiente agradável, simpatia dos gatinhos que vem procurar para brincar, diversidade de lanches com raça dos felinos.<br>Opções de livros para leitura.<br>Super recomendo para que gosta de um ambiente tranquilo e aconchegante.<cite>Angélica M., no Google</cite></blockquote>
+<blockquote>O lugar é muito bem organizado e todo voltado aos peludos, tem um espaço reservado só pra eles... Os bichinhos são bem cuidados!<br><br>É a segunda vez que vou ao local, o atendimento e o café são muito bons. O local conta com uma boa variedade de cafés, doces e gelatos.<cite>Vinício P., no Google</cite></blockquote>
+</div></div></section>
+<section><div class="in"><p class="lbl">Monte o seu pedido</p><h2>Diga o que vai hoje</h2>
+<form data-pedido="5554999184741" data-oi="Oi, Miatto Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como retiro?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Taça gelada de chocolate" checked>Taça gelada de chocolate</label><label><input type="checkbox" value="Café com leite">Café com leite</label><label><input type="checkbox" value="Expresso">Expresso</label><label><input type="checkbox" value="Mocca">Mocca</label><label><input type="checkbox" value="Torrada na chapa">Torrada na chapa</label><label><input type="checkbox" value="Omelete">Omelete</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Miatto Café! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5554999184741" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="dk"><div class="in"><p class="lbl">Dúvidas</p><h2>O que mais perguntam</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha os itens acima e toque em enviar: a mensagem já vai pronta no WhatsApp da Miatto.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, no WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça a sábado, das 7h30 às 18h30. Domingo, das 15h às 18h30. Segunda, fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Rua General Gomes Carneiro, 83, Centro, Bento Gonçalves, RS.</p></details>
+<details><summary>Posso ir com meu pet?</summary><p>Uma cliente conta que há um espaço reservado aos peludos. Pergunte no WhatsApp para combinar.</p></details>
+</div></section>
+<section><div class="in hor"><div><p class="lbl">Horário</p><h2>Quando abrimos</h2><dl><dt>Segunda</dt><dd>Fechado</dd><dt>Terça a sábado</dt><dd>7h30 às 18h30</dd><dt>Domingo</dt><dd>15h às 18h30</dd></dl></div>
+<div><p class="lbl">Endereço</p><h2>Venha tomar um café</h2><p>Rua General Gomes Carneiro, 83<br>Centro, Bento Gonçalves, RS<br>CEP 95700-172</p><p style="margin-top:22px"><a data-btn class="btn" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site." target="_blank" rel="noopener" style="background:var(--g);color:var(--c)">Chamar no WhatsApp</a></p></div></div></section>
+<footer>Miatto Café, cafeteria temática em Bento Gonçalves. Nota 4,8 no Google, em 148 avaliações.</footer>
+<a data-btn class="btn fixo" id="fx" href="https://wa.me/5554999184741?text=Oi%2C%20Miatto%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>var f=document.getElementById('fx');function t(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',t,{passive:true});t()</script>
+<script src="kit.js" defer></script></body></html>
